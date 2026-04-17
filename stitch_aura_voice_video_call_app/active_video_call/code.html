@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Video Call - The Velvet Stage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body h-screen w-screen overflow-hidden flex flex-col relative antialiased">
+<!-- Background Remote Host Video -->
+<div class="absolute inset-0 z-0 bg-surface-container-low">
+<img alt="Professional woman looking directly at camera in a softly lit elegant room" class="w-full h-full object-cover opacity-90 mix-blend-screen" data-alt="Professional confident woman looking directly into camera, warm soft lighting, modern elegant living room background with deep shadows and rich textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKG1KdY1vrmIXII8OsSKoE9Ob0ur2q0-NZ1Wte0mYVROIadiKsVs7tiTwP_9AKfsKUc8XwX3Z0KFToZWv9Au0v1ZeYLztLcOFiE1hRB3Ozn-zNKXCug5xaoZWFbtVrqHqb8CS2VnXEsGngMKcU15BLn03op9zO1VfWVFKlhYigJlU9HciQlp3XS0TyPmH_vgYr7KFQdTfui0wgnsYGPclQ-aIaX-ZJTC3siXPVqCn5xizfiaDJOv6BeiSIZzQv9HLMxxv3ZQ4r1hY"/>
+<!-- Subtle dark gradient overlay to ensure UI legibility -->
+<div class="absolute inset-0 bg-gradient-to-b from-surface/60 via-transparent to-surface/90 mix-blend-multiply"></div>
+</div>
+<!-- Top Overlays (Host Name & Duration / Local PiP) -->
+<header class="relative z-10 w-full p-6 flex justify-between items-start pointer-events-none">
+<!-- Left: Host Info -->
+<div class="flex flex-col gap-2 pointer-events-auto">
+<div class="flex items-center gap-3 bg-surface-variant/40 backdrop-blur-[24px] px-4 py-3 rounded-[1.5rem] shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center overflow-hidden border-2 border-transparent">
+<img alt="Host avatar" class="w-full h-full object-cover" data-alt="Headshot of professional woman, warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi1Ax1YrABDMjtrqS0rFGLM8Is6sEgCCZtjuSzYsC40n_ItENmiWTJ5oEajXIjnsB7LEcWUNx7kMvGG4DdYBl-HP90srRpD6H9aoXzZ8RmAGiXLDpWgJv_wTZGfYHazTyAQg5A7ZGoHkx-k5wdWrQdcdSHucJuP87Ym29THQkkbPriRPxL5VnNzliLvzbpnWOndqQKVSCtDxv-Vgql4OGRR10-jD_s7PBdJ0BmPfuNUQ_Y38VEYQn5uJ0ZR2BNAcUOUnnL8UP0YqA"/>
+</div>
+<div class="flex flex-col">
+<h1 class="font-headline text-lg font-bold text-on-surface leading-tight tracking-tight">Elena Rostova</h1>
+<span class="font-body text-sm text-on-surface-variant flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+                        Live
+                    </span>
+</div>
+</div>
+</div>
+<!-- Right: Local PiP & Duration -->
+<div class="flex flex-col items-end gap-4 pointer-events-auto">
+<!-- Duration Tag -->
+<div class="bg-surface-variant/40 backdrop-blur-[24px] px-4 py-2 rounded-full shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
+<span class="font-body text-sm font-medium text-on-surface tabular-nums">45:12</span>
+</div>
+<!-- Local PiP -->
+<div class="relative w-32 h-48 rounded-lg overflow-hidden border-2 border-outline-variant/15 shadow-[0_20px_40px_rgba(0,0,0,0.4)] cursor-pointer hover:scale-105 transition-transform duration-300">
+<img alt="Local user camera preview" class="w-full h-full object-cover" data-alt="Young man looking thoughtfully, dimly lit room with subtle blue ambient light, focus on face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD80lyvq8xlrZaC7dZwerFVUpb2lDlPcCNNtlEruMyuiAIrkibahvygniHUdpl8fAd61pQA3cx_EmdsfNEAWHYdnAA9_OhQ51zbfJd2booxi2ZmxMK0jz29pVQI4di2tkzX1vOX2WGFYZAGtnGxOpsr3Fpj_Vt3UCpFNtvwMPiSt9kyhLC6XiRz5-aLVcjMPXT-oKC3eFqoSbNwkLcHqNwOVSGUQyfC_ouANARclSD2MefGcp8v6B2QkNWbS_fbaTFAYzXCFZ5iem4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute bottom-2 left-2 flex items-center justify-center w-6 h-6 rounded-full bg-surface-variant/60 backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px] text-on-surface">mic</span>
+</div>
+</div>
+</div>
+</header>
+<!-- Center Canvas (Empty for gesture space/focus) -->
+<main class="flex-grow relative z-0"></main>
+<!-- Bottom Controls -->
+<footer class="relative z-10 w-full pb-10 pt-4 px-6 flex flex-col items-center justify-end pointer-events-none">
+<div class="w-full max-w-md flex items-center justify-between pointer-events-auto relative">
+<!-- Glassmorphic Control Bar -->
+<div class="flex-1 flex items-center justify-center gap-4 bg-surface-bright/40 backdrop-blur-[24px] rounded-full p-2 mr-6 shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<!-- Flip Camera -->
+<button class="w-14 h-14 flex items-center justify-center rounded-full hover:bg-surface-variant/60 transition-colors group">
+<span class="material-symbols-outlined text-on-surface group-hover:text-primary transition-colors text-2xl" data-icon="flip_camera_ios">flip_camera_ios</span>
+</button>
+<!-- Camera Toggle (Active) -->
+<button class="w-14 h-14 flex items-center justify-center rounded-full bg-surface-container-highest hover:bg-surface-variant transition-colors group">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="videocam">videocam</span>
+</button>
+<!-- Mic Toggle (Muted state example) -->
+<button class="w-14 h-14 flex items-center justify-center rounded-full bg-surface-container-lowest border border-outline-variant/15 hover:bg-surface-variant transition-colors group relative">
+<span class="material-symbols-outlined text-on-surface-variant text-2xl" data-icon="mic_off">mic_off</span>
+<!-- Optional active indicator could go here if unmuted -->
+</button>
+</div>
+<!-- Isolated End Call Button -->
+<button class="w-16 h-16 rounded-full bg-tertiary-container text-on-tertiary-container shadow-[0_10px_30px_rgba(253,78,77,0.4)] flex items-center justify-center hover:bg-tertiary hover:scale-105 transition-all flex-shrink-0">
+<span class="material-symbols-outlined fill text-3xl" data-icon="call_end" data-weight="fill">call_end</span>
+</button>
+</div>
+</footer>
+</body></html>

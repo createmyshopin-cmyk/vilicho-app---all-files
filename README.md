@@ -16,6 +16,18 @@ This is an [Expo](https://expo.dev) project created with [`create-expo-app`](htt
    npx expo start
    ```
 
+### Admin panel (Next.js API + dashboard)
+
+The `admin-panel` app serves REST routes used by the mobile client (for example `POST /api/agora/token` and Razorpay routes). From the repo root:
+
+```bash
+cd admin-panel && npm install && npm run dev
+```
+
+Configure `admin-panel/.env.local` using `admin-panel/.env.example` (Agora App ID + certificate, optional Firebase Admin for real auth). Point the Expo app at this server with `EXPO_PUBLIC_API_BASE_URL` (see root `.env.example`). The dev client uses `Authorization: Bearer TESTING_BYPASS_TOKEN` when `USE_MOCK_AUTH` is true in `lib/api-client.ts`, matching the admin API test bypass.
+
+From the monorepo root you can also run `npm run admin:dev` after installing `admin-panel` dependencies once.
+
 In the output, you'll find options to open the app in a
 
 - [development build](https://docs.expo.dev/develop/development-builds/introduction/)

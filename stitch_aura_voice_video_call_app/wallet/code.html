@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wallet - The Velvet Stage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .text-glow {
+                text-shadow: 0 0 40px rgba(186, 158, 255, 0.4);
+            }
+            .glass-panel {
+                @apply bg-surface-variant/60 backdrop-blur-xl;
+            }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen antialiased overflow-x-hidden relative">
+<!-- Ambient Background Glow -->
+<div class="fixed top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[100px] pointer-events-none -z-10"></div>
+<!-- TopAppBar -->
+<header class="bg-slate-950 flex justify-between items-center w-full px-6 py-4 fixed top-0 z-40 transition-all no-line tonal-layering">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container flex-shrink-0">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="close up portrait of a young woman with soft natural lighting on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjLS66ji5WgYvRlPvsqvqL_omMenR-L0mWOYd_vFa3T8IK96sEaoVrFcKVFMGqz8KfiFUGMWuKKS8tjVifiVfI_VdrqYaJIK3D4GtzJOTe4-0YFQp7jHkvA7zRkRRNX1-Tuqqy724r9F5N9Q-bE7Ekno9wTSvVuxjLsk7vcooR6AF90hn6XZLaVIrwT3ZV9jgYr2qb3QIIG4uH7PkF7Wne1ub_NUZ44cuzUZ6uuAsorrbymfHgrfEvl3fsjJdKMKGzA3n9Hoxi8bo"/>
+</div>
+<h1 class="font-['Manrope'] text-lg font-bold text-violet-400 font-black">Good evening, Alex</h1>
+</div>
+<div class="flex items-center">
+<button class="bg-surface-container-high hover:bg-slate-900/50 rounded-full px-4 py-2 flex items-center gap-2 scale-98 transition-all">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span class="font-headline font-bold text-violet-400">2,450 Coins</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-28 pb-40 px-4 md:px-8 max-w-3xl mx-auto space-y-12">
+<!-- Balance Header -->
+<section class="flex flex-col items-center justify-center pt-8 pb-4">
+<span class="font-label text-sm font-semibold tracking-widest uppercase text-on-surface-variant mb-2">Current Balance</span>
+<div class="flex items-center justify-center gap-3">
+<span class="material-symbols-outlined text-[48px] text-primary" style="font-variation-settings: 'FILL' 1;">toll</span>
+<h2 class="font-headline font-black text-6xl tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-primary to-primary-dim text-glow">
+                    2,450
+                </h2>
+</div>
+</section>
+<!-- Add Coins (Store) -->
+<section class="space-y-6">
+<h3 class="font-headline font-bold text-2xl text-on-surface">Add Coins</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Best Value Card (Asymmetric / Highlighted) -->
+<div class="sm:col-span-2 relative bg-surface-container-high rounded-xl p-6 flex flex-col sm:flex-row items-center justify-between overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<!-- Subtle inner glow for highlight -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent pointer-events-none"></div>
+<div class="flex items-center gap-6 z-10 w-full sm:w-auto mb-4 sm:mb-0">
+<div class="w-16 h-16 rounded-full bg-surface-container-lowest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-4xl text-primary" style="font-variation-settings: 'FILL' 1;">diamond</span>
+</div>
+<div>
+<div class="flex items-center gap-3 mb-1">
+<h4 class="font-headline font-extrabold text-2xl text-on-surface">10,000</h4>
+<span class="bg-tertiary-container text-on-surface font-label text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">+ 2,500 Bonus</span>
+</div>
+<p class="font-body text-sm text-on-surface-variant">The High Roller Package</p>
+</div>
+</div>
+<button class="z-10 w-full sm:w-auto bg-gradient-to-r from-primary to-primary-dim text-surface-container-lowest font-headline font-bold text-lg px-8 py-4 rounded-full hover:scale-95 transition-transform">
+                        $49.99
+                    </button>
+</div>
+<!-- Standard Package 1 -->
+<div class="bg-surface-container-low rounded-xl p-6 flex flex-col items-center justify-center text-center space-y-4 hover:bg-surface-bright/40 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-secondary" style="font-variation-settings: 'FILL' 1;">stacks</span>
+<div>
+<h4 class="font-headline font-bold text-xl text-on-surface">5,000 Coins</h4>
+<p class="font-body text-xs text-on-surface-variant mt-1">+ 500 Bonus</p>
+</div>
+<div class="bg-surface-container-highest text-primary font-headline font-bold px-6 py-2 rounded-full mt-2">
+                        $24.99
+                    </div>
+</div>
+<!-- Standard Package 2 -->
+<div class="bg-surface-container-low rounded-xl p-6 flex flex-col items-center justify-center text-center space-y-4 hover:bg-surface-bright/40 transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-4xl text-secondary-dim" style="font-variation-settings: 'FILL' 1;">monetization_on</span>
+<div>
+<h4 class="font-headline font-bold text-xl text-on-surface">1,000 Coins</h4>
+<p class="font-body text-xs text-on-surface-variant mt-1">Starter Pack</p>
+</div>
+<div class="bg-surface-container-highest text-primary font-headline font-bold px-6 py-2 rounded-full mt-2">
+                        $4.99
+                    </div>
+</div>
+</div>
+</section>
+<!-- Transaction History -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h3 class="font-headline font-bold text-2xl text-on-surface">History</h3>
+<button class="font-body text-sm text-primary hover:text-primary-dim transition-colors">View All</button>
+</div>
+<div class="space-y-3">
+<!-- Transaction Item -->
+<div class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Purchased Coins</p>
+<p class="font-body text-xs text-on-surface-variant">Today, 4:20 PM</p>
+</div>
+</div>
+<span class="font-headline font-bold text-lg text-primary">+ 5,500</span>
+</div>
+<!-- Transaction Item -->
+<div class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-dim">remove</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Call with Sarah</p>
+<p class="font-body text-xs text-on-surface-variant">Yesterday, 8:45 PM</p>
+</div>
+</div>
+<span class="font-headline font-bold text-lg text-on-surface">- 450</span>
+</div>
+<!-- Transaction Item -->
+<div class="bg-surface-container-low rounded-lg p-4 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary-dim">remove</span>
+</div>
+<div>
+<p class="font-headline font-semibold text-on-surface">Gift Sent</p>
+<p class="font-body text-xs text-on-surface-variant">Oct 12, 10:15 AM</p>
+</div>
+</div>
+<span class="font-headline font-bold text-lg text-on-surface">- 1,000</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-slate-900/60 backdrop-blur-xl font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md rounded-[3rem] shadow-[0_20px_40px_rgba(0,0,0,0.4)] z-50 flex justify-around items-center px-4 py-2 no-line tonal-layering">
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 group">
+<span class="material-symbols-outlined text-[24px] mb-1 group-hover:text-violet-300 transition-colors">home</span>
+            Home
+        </button>
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 group">
+<span class="material-symbols-outlined text-[24px] mb-1 group-hover:text-violet-300 transition-colors">explore</span>
+            Browse
+        </button>
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 group">
+<span class="material-symbols-outlined text-[24px] mb-1 group-hover:text-violet-300 transition-colors">call</span>
+            Calls
+        </button>
+<!-- Active Tab: Wallet -->
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500/20 to-violet-900/20 text-violet-300 rounded-full p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px] mb-1" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+            Wallet
+        </button>
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 group">
+<span class="material-symbols-outlined text-[24px] mb-1 group-hover:text-violet-300 transition-colors">person</span>
+            Profile
+        </button>
+</nav>
+</body></html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Voice Call</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen relative overflow-hidden flex flex-col antialiased selection:bg-primary/30">
+<!-- Ambient Background Gradient -->
+<div class="absolute inset-0 bg-gradient-to-b from-primary-dim/20 via-surface to-surface-container-low pointer-events-none z-0"></div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 flex-1 flex flex-col items-center justify-center w-full max-w-md mx-auto px-6 pt-12 pb-32">
+<!-- Center Avatar with Static "Pulsing" Halo Effect -->
+<div class="relative flex items-center justify-center mb-12">
+<!-- Outer Halo -->
+<div class="absolute w-[280px] h-[280px] rounded-full bg-primary/5"></div>
+<!-- Inner Halo -->
+<div class="absolute w-[200px] h-[200px] rounded-full bg-primary/10"></div>
+<!-- Avatar Container -->
+<div class="relative w-[120px] h-[120px] rounded-full overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] border-4 border-surface-container-lowest">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young woman with soft cinematic lighting and dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyOrfVlhzd6g7OfC41qc_Y6vy6IeNKgDeNxtgpdBDKas3lFqX8ToFOYNZC13WNOSHtiM3oomK4hh-eRVDgKgQIgxSdE2n8DIx7ium2iLNDezPFu2xof4iBsjiwrThdWmvo7HsSferFNtiO-pHsRJiW2YieVeyfoQiBp5E5EhoopRj6X78fdvCavSF9Go1de-GWSwcW2BDLyxYjYH83jBid2WlDQdghI0Js3grP-704lY_A8uz2mKMgdGEOwywMQjoyqtG56hVTVMI"/>
+</div>
+</div>
+<!-- Typography & Status -->
+<div class="flex flex-col items-center text-center space-y-6">
+<h1 class="font-headline text-4xl font-bold tracking-tight text-on-surface">Elena Rostova</h1>
+<div class="flex items-center gap-2 font-label text-xl tracking-widest text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">fiber_manual_record</span>
+<span>12:45</span>
+</div>
+<!-- Status Chip -->
+<div class="inline-flex items-center gap-2 bg-surface-variant/60 backdrop-blur-md px-5 py-2.5 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-secondary text-[18px]">local_fire_department</span>
+<span class="font-label text-sm font-medium text-on-surface-variant">Burning ~10 coins/min</span>
+</div>
+</div>
+</main>
+<!-- Bottom Controls (Floating) -->
+<div class="absolute bottom-10 left-0 right-0 z-20 flex justify-center items-center gap-8 px-6">
+<!-- Mute Button -->
+<button class="w-16 h-16 rounded-full bg-surface-container-highest flex flex-col items-center justify-center text-primary hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform" data-icon="mic_off">mic_off</span>
+</button>
+<!-- End Call Button (Destructive) -->
+<button class="w-20 h-20 rounded-full bg-tertiary-container flex flex-col items-center justify-center text-on-tertiary shadow-[0_20px_40px_rgba(0,0,0,0.4)] hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-4xl" data-icon="call_end" style="font-variation-settings: 'FILL' 1;">call_end</span>
+</button>
+<!-- Speakerphone Button -->
+<button class="w-16 h-16 rounded-full bg-surface-container-highest flex flex-col items-center justify-center text-primary hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-3xl group-hover:scale-105 transition-transform" data-icon="volume_up">volume_up</span>
+</button>
+</div>
+</body></html>

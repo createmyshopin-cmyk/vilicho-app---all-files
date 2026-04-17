@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Post-Call Summary &amp; Rating</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .material-symbols-outlined.fill { font-variation-settings: 'FILL' 1; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface h-screen w-full overflow-hidden flex items-end justify-center relative antialiased">
+<div class="absolute inset-0 z-0 bg-gradient-to-b from-surface to-surface-container opacity-80 pointer-events-none"></div>
+<div class="relative z-10 w-full max-w-lg bg-surface-container-low rounded-t-xl shadow-[0_-20px_60px_rgba(0,0,0,0.6)] flex flex-col pt-8 pb-10 px-6 sm:px-8 border-t border-outline-variant/10">
+<div class="absolute top-3 left-1/2 -translate-x-1/2 w-12 h-1.5 bg-surface-container-highest rounded-full"></div>
+<div class="flex flex-col items-center text-center space-y-6 mt-4">
+<div class="w-24 h-24 bg-surface-container-highest rounded-full flex items-center justify-center relative shadow-[0_0_40px_rgba(186,158,255,0.15)]">
+<span class="material-symbols-outlined text-5xl text-primary fill">check_circle</span>
+<div class="absolute inset-0 border-2 border-primary/20 rounded-full scale-110"></div>
+<div class="absolute inset-0 border border-primary/10 rounded-full scale-125"></div>
+</div>
+<div class="space-y-2">
+<h1 class="font-headline text-3xl sm:text-4xl font-extrabold tracking-tight text-on-surface">Call Ended</h1>
+<p class="font-body text-on-surface-variant text-base">Your session with Alex has concluded.</p>
+</div>
+<div class="w-full bg-surface-container rounded-lg p-5 flex justify-around items-center mt-2 border border-outline-variant/10">
+<div class="flex flex-col items-center space-y-1">
+<span class="material-symbols-outlined text-primary-dim text-xl">schedule</span>
+<span class="font-body text-sm text-on-surface-variant">Duration</span>
+<span class="font-headline text-lg font-bold text-on-surface">15m 30s</span>
+</div>
+<div class="w-px h-12 bg-surface-container-highest"></div>
+<div class="flex flex-col items-center space-y-1">
+<span class="material-symbols-outlined text-primary-dim text-xl fill">toll</span>
+<span class="font-body text-sm text-on-surface-variant">Coins Spent</span>
+<span class="font-headline text-lg font-bold text-on-surface">155 🪙</span>
+</div>
+</div>
+<div class="w-full pt-6 space-y-4">
+<h2 class="font-headline text-xl font-bold text-on-surface text-center">How was your experience?</h2>
+<div class="flex justify-center items-center space-x-3">
+<button class="text-surface-container-highest hover:text-primary transition-colors focus:outline-none group">
+<span class="material-symbols-outlined text-4xl group-hover:fill">star</span>
+</button>
+<button class="text-surface-container-highest hover:text-primary transition-colors focus:outline-none group">
+<span class="material-symbols-outlined text-4xl group-hover:fill">star</span>
+</button>
+<button class="text-surface-container-highest hover:text-primary transition-colors focus:outline-none group">
+<span class="material-symbols-outlined text-4xl group-hover:fill">star</span>
+</button>
+<button class="text-surface-container-highest hover:text-primary transition-colors focus:outline-none group">
+<span class="material-symbols-outlined text-4xl group-hover:fill">star</span>
+</button>
+<button class="text-surface-container-highest hover:text-primary transition-colors focus:outline-none group">
+<span class="material-symbols-outlined text-4xl group-hover:fill">star</span>
+</button>
+</div>
+</div>
+<div class="w-full flex flex-col space-y-3 pt-6 mt-2">
+<button class="w-full h-14 bg-gradient-to-r from-primary to-primary-dim text-on-primary font-headline text-lg font-bold rounded-full shadow-[0_10px_20px_rgba(186,158,255,0.2)] hover:shadow-[0_15px_30px_rgba(186,158,255,0.3)] transition-shadow">
+                    Submit Review
+                </button>
+<button class="w-full h-14 bg-transparent text-primary font-headline text-base font-semibold rounded-full hover:bg-surface-container-highest transition-colors">
+                    Back to Home
+                </button>
+</div>
+</div>
+</div>
+</body></html>

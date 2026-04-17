@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Velvet Stage - Home Tab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.surface');
+            color: theme('colors.on-surface');
+            font-family: theme('fontFamily.body');
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased min-h-screen relative pb-32">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 py-4 docked full-width top-0 bg-slate-950 no-line tonal-layering flat no-shadows sticky z-40">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container-high shrink-0">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young man with dark hair in a moody, low-light studio setting with purple rim light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVcL3yYhWeSTVb0SVRVeJBluxhgUz_TPTg4AKFffioI4b2fLXXkn4KcrBwzXU1JYpb_s0pU_m9Ccs-lcgNSQaKX-t32XN9FxxsYb4SJrYpZz7l6gMejo3R_zjmWWRv9ISDZE8AB9SUFZjlWhy1e_M7A1wFdrRB-B6hY4cripZaX8lv4x2dPTxroPujLGwxFkCvs8AtuoCTvTrHlTH4Kok74QY2Ap2Zj1ONTPn35f-E6O4FgUsnWaPdWxo4hcsIeUnY9sj5mrsH6AY"/>
+</div>
+<h1 class="font-['Manrope'] text-lg font-bold text-violet-400">Good evening, Alex</h1>
+</div>
+<div class="flex items-center bg-surface-container-highest px-4 py-2 rounded-full scale-98 transition-all hover:bg-slate-900/50">
+<span class="material-symbols-outlined text-[#F59E0B] mr-2" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span class="font-label text-sm font-semibold text-on-surface">2,450 Coins</span>
+</div>
+</header>
+<main class="px-6 py-8 space-y-12">
+<!-- Online Now Section (Horizontal Scroll) -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-headline text-2xl font-bold text-on-surface">Online Now</h2>
+<a class="font-label text-sm text-primary hover:text-primary-dim transition-colors" href="#">View All</a>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-6 pb-4 -mx-6 px-6">
+<!-- Online Host 1 -->
+<div class="flex flex-col items-center gap-3 shrink-0 group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-transparent group-hover:border-primary transition-colors duration-300">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Portrait of a young woman with soft natural makeup, dramatic neon purple and blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpxlh1YiAx4CvxSM0E8Ye8e6SG0E3ZFg7CqurKWk9kuEHvN3qA--QfMiTZwk0teEVsAYuwvp_vOrfv-KOc_mP55jEnMPtl0DFMEVW6pI8PKw2lwRxGIMETwWkr8XBHvNgaVFMSXKfU7NhtQZNTqi-EYlLPL6PQMX288I2tdfC9stFyE8teulJHfZntuMcNBpzFzz2L8l-fvsKbNycaA3EM4EujyvztBHX2iBM3_Sza5A7ADC98FQChVO2rwRckzwZgxcuqZno5tlA"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border-2 border-surface"></div>
+</div>
+<div class="text-center">
+<p class="font-body text-sm font-semibold text-on-surface">Maya</p>
+<div class="flex items-center justify-center text-xs text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[#F59E0B] text-[12px] mr-1" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span>15/min</span>
+</div>
+</div>
+</div>
+<!-- Online Host 2 -->
+<div class="flex flex-col items-center gap-3 shrink-0 group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-transparent group-hover:border-primary transition-colors duration-300">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Portrait of a woman with vibrant hair color in a dimly lit room with soft ambient light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOsS8mGFK5pxj5spQKvhYz20Uh58ngxZ_jbgnlsK43XBIGpWjDXsKUV74KeKDqtaWYdu_hTZn66SUh14oJ4N4L9fG3zoMyWCiDGD3XmyCFUfpfoJWGV4rlI0jOonhJxBkP-1RiNthijMnjipxdMMeG9L-TbpiooDjr9ak_QFq1BGAZlw72tBJLGtnXtIG6ehVn8joiS5oUF5dljdtzu-Z3jOpRqjQguQUKczgUKuC_zxmvOCaIooyX9sTmoElLrZxnYokD9HOex-Y"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border-2 border-surface"></div>
+</div>
+<div class="text-center">
+<p class="font-body text-sm font-semibold text-on-surface">Sarah</p>
+<div class="flex items-center justify-center text-xs text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[#F59E0B] text-[12px] mr-1" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span>12/min</span>
+</div>
+</div>
+</div>
+<!-- Online Host 3 -->
+<div class="flex flex-col items-center gap-3 shrink-0 group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-transparent group-hover:border-primary transition-colors duration-300">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Close up of a handsome man with a short beard, cinematic dark lighting with a subtle blue cast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpQLZfOqkWvGVf4q9oxK6Jj9NlzdA806UdvaL6hIfLG29I7M207LG0eFqJ2cQCcyGMmHO6mDCWlqqQ7M42gyxexn5Ma1b1GvGQPwtJsw65oA0Wa4dGdxhuWUQBBaiPiJBbEutaapCxkxM-E-M-Fqbq-F1GAk-5cHT_yazfdlmJ7rV7S9xyjdPJWTZWKxLNsDPaHtYc64hoBs9B42gG-XYyYCOyZEOSogtRgB9RoGsp57PvdLzIxp8Ta-4cuC7kJKxmgZqNydylg7c"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border-2 border-surface"></div>
+</div>
+<div class="text-center">
+<p class="font-body text-sm font-semibold text-on-surface">David</p>
+<div class="flex items-center justify-center text-xs text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[#F59E0B] text-[12px] mr-1" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span>20/min</span>
+</div>
+</div>
+</div>
+<!-- Online Host 4 -->
+<div class="flex flex-col items-center gap-3 shrink-0 group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-transparent group-hover:border-primary transition-colors duration-300">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Portrait of an elegant woman with dark hair, looking directly at the camera, moody violet lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWoicmpoZBGlhOJK5sju1ykGROvsmUgPuiWRRjF1PLe6eCMckGSVEH75t-bdMxoqN8Ize76DXiaT1o1kn49UOtMQAa_XgPYvlTzMQlR5nA0cCkLYCRJkhfapo3qeGwuiWXT3NVUOwG9bXh_Lr8UEw_yd0oiMxWhHDnEy0aQ0z272WuNTdiJoc6pTBxzJ5Pj4cJt0eLY_T1x1YZMt94UllW1zXTwUo2viLcIqzFm5JVVmjOX3ahJXLN6i0ucrmef6SHDaelH9e_Gw4"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border-2 border-surface"></div>
+</div>
+<div class="text-center">
+<p class="font-body text-sm font-semibold text-on-surface">Elena</p>
+<div class="flex items-center justify-center text-xs text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[#F59E0B] text-[12px] mr-1" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span>10/min</span>
+</div>
+</div>
+</div>
+<!-- Online Host 5 -->
+<div class="flex flex-col items-center gap-3 shrink-0 group cursor-pointer">
+<div class="relative">
+<div class="w-20 h-20 rounded-full overflow-hidden border-2 border-transparent group-hover:border-primary transition-colors duration-300">
+<img alt="Host Avatar" class="w-full h-full object-cover" data-alt="Portrait of an attractive woman with soft curls, low key lighting, soft background blur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIJlPiLz1e17yPtW4qrNsL-1eNptL0MxLM2PxM-sOvm-9n3VVGpHxgUGbk_3N_CbSob4YHZvS9NeWUJDBgI2tD7il6GLBALjVokA21HGHFR4_j-lPUtDIHUTea8DXNgcPYwO48ySEGRNrwZjaYCLud5Y_PBLoTTWORbm6nL6p-G5aT-Sdxjc6f1GhDOixbFF7S9O2UV2H6XD2byNIgYvcJBVZgkSu2_TOPrxR8VDJqC9IjD3xIWFlN9LMnSgZH6VeasTSr9L5S7Lc"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 rounded-full border-2 border-surface"></div>
+</div>
+<div class="text-center">
+<p class="font-body text-sm font-semibold text-on-surface">Chloe</p>
+<div class="flex items-center justify-center text-xs text-on-surface-variant mt-1">
+<span class="material-symbols-outlined text-[#F59E0B] text-[12px] mr-1" style="font-variation-settings: 'FILL' 1;">generating_tokens</span>
+<span>18/min</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Top Rated Hosts Section -->
+<section>
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-6">Top Rated Hosts</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Large Host Card 1 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] relative flex flex-col hover:bg-surface-container-high transition-colors">
+<div class="h-64 w-full relative">
+<img alt="Host Cover" class="w-full h-full object-cover" data-alt="Cinematic portrait of an expressive young woman with dark curly hair looking softly at the camera, deep shadows and cool blue-purple rim light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1Iy2QnNcWKcqXsUbTfFhhAqjd1UqfFB00kVewWBCm4x3N7aqZHlfos-q5TxXDGtjAcztToqUuiDyePjJ8A_e2xyTc7eLOgcA6V86tlkvNcHaefY1HcFc6saSo6h6IkT7lFcwKwcWXkJlzbOm2ohfcYvG87ybN3VkVpyUdjwF3MMQpqTyOVSy3whoYu1FEzKEuDRipis-9_BV5iL5OKZ0tN7See9Jok_23MpAENhCTDsqPWAsY-jrvsfFCgdUEMMVKZKRtAhPKv-c"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-surface-variant/80 backdrop-blur-md px-3 py-1.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-sm font-semibold text-on-surface">4.9</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow z-10 -mt-12 bg-surface-container rounded-t-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Jasmine T.</h3>
+<p class="font-body text-sm text-on-surface-variant">Voice Chat &amp; Companion</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-lg font-bold text-primary">25</span>
+<span class="font-label text-xs text-on-surface-variant">Coins/min</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-surface-container-highest text-on-surface-variant text-xs px-3 py-1 rounded-full font-label">Listening</span>
+<span class="bg-surface-container-highest text-on-surface-variant text-xs px-3 py-1 rounded-full font-label">Advice</span>
+<span class="bg-surface-container-highest text-on-surface-variant text-xs px-3 py-1 rounded-full font-label">Humor</span>
+</div>
+<button class="mt-auto w-full h-14 rounded-full bg-gradient-to-r from-primary to-primary-dim text-surface font-headline font-bold text-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">call</span>
+                            Call Now
+                        </button>
+</div>
+</div>
+<!-- Large Host Card 2 -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] relative flex flex-col hover:bg-surface-container-high transition-colors">
+<div class="h-64 w-full relative">
+<img alt="Host Cover" class="w-full h-full object-cover" data-alt="Portrait of a young handsome man looking off camera in a neon-lit urban environment at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDMYDYcuxVOZ1MoXjQxcmYPPYJ5llPixKOdMLHg4LdV6GRR8CYlNjsIlvRjCG5sjJTUHnc_s896tPFqvjelfwtgcCuVLIyC1U46oc_j7dQEuyJaJxWcVDj6VVbNtKC7Gvz0CowgVGXzH7ZknroqYZEMaHv8Ob-pAKULhXrny7_VtsyLwQmSHUck0NpEBvyqZGqkUhDfxxoPloVJcty6WUIyE4-BiKE51JlwCGfIoGvTtumC0e2dvwcYS5W8j5Lyct_wLNl1dYXej8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute top-4 right-4 bg-surface-variant/80 backdrop-blur-md px-3 py-1.5 rounded-full flex items-center gap-1">
+<span class="material-symbols-outlined text-yellow-400 text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-sm font-semibold text-on-surface">4.8</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-grow z-10 -mt-12 bg-surface-container rounded-t-xl">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="font-headline text-2xl font-bold text-on-surface">Marcus R.</h3>
+<p class="font-body text-sm text-on-surface-variant">Deep Conversations</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label text-lg font-bold text-primary">18</span>
+<span class="font-label text-xs text-on-surface-variant">Coins/min</span>
+</div>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-surface-container-highest text-on-surface-variant text-xs px-3 py-1 rounded-full font-label">Philosophy</span>
+<span class="bg-surface-container-highest text-on-surface-variant text-xs px-3 py-1 rounded-full font-label">Life Coaching</span>
+</div>
+<button class="mt-auto w-full h-14 rounded-full bg-gradient-to-r from-primary to-primary-dim text-surface font-headline font-bold text-lg flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">call</span>
+                            Call Now
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center px-4 fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md rounded-[3rem] bg-slate-900/60 backdrop-blur-xl no-line tonal-layering shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500/20 to-violet-900/20 text-violet-300 rounded-full p-3 font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase scale-95 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-xl" style="font-variation-settings: 'FILL' 1;">home</span>
+            Home
+        </a>
+<!-- Browse -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">explore</span>
+            Browse
+        </a>
+<!-- Calls -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">call</span>
+            Calls
+        </a>
+<!-- Wallet -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">account_balance_wallet</span>
+            Wallet
+        </a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-400 p-3 font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">person</span>
+            Profile
+        </a>
+</nav>
+</body></html>

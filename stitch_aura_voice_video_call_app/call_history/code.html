@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Call History</title>
+<!-- Fonts & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Design System Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen antialiased selection:bg-primary-container selection:text-on-primary-container pb-32">
+<!-- TopAppBar -->
+<header class="bg-slate-950 flex justify-between items-center w-full px-6 py-4 fixed top-0 left-0 right-0 z-40">
+<div class="flex items-center gap-3">
+<img alt="User profile photo" class="w-10 h-10 rounded-full object-cover" data-alt="close up portrait of a young man with short brown hair smiling warmly against a clean light background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3_HptCX-IyP94wAwf0HyrOc22rdfR16CDlVnF7toQevj26VE0I5nmKhMKDGOucbICjyg9aqws6CFip4uxX3tR9O6E0O2FAtPgvfEb2q85nlVTECj8xpeB5su4m6hC0hyCT-5moBXjOpZMGWyLHXuFeb0RXjjXGMtLI2CHYPFsckhzemIGlOVIdSTW_6VWKgraKz5076RGLcCjq4p7YVuH-UYMX40rkNrfevFGtU4pfdcgqoNn-WbB8AuRd6U1Oe4dJTLp-6nAtbU"/>
+<h1 class="font-['Manrope'] text-lg font-bold text-violet-400 font-black tracking-tight">Good evening, Alex</h1>
+</div>
+<div class="bg-surface-container-highest px-4 py-2 rounded-full flex items-center gap-2">
+<span class="font-['Manrope'] text-sm font-bold text-violet-400">2,450 Coins</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-4 max-w-2xl mx-auto">
+<!-- Page Header -->
+<div class="mb-8 px-2">
+<h2 class="font-headline text-3xl font-extrabold text-on-surface tracking-tight">History</h2>
+</div>
+<!-- Tabs -->
+<div class="flex gap-3 mb-8 overflow-x-auto no-scrollbar px-2">
+<button class="px-6 py-3 rounded-full bg-surface-bright text-on-surface font-label font-medium text-sm shadow-[0_8px_16px_rgba(0,0,0,0.2)] transition-all">All</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-low text-on-surface-variant font-label font-medium text-sm hover:bg-surface-container transition-colors">Voice</button>
+<button class="px-6 py-3 rounded-full bg-surface-container-low text-on-surface-variant font-label font-medium text-sm hover:bg-surface-container transition-colors">Video</button>
+</div>
+<!-- Call List -->
+<div class="flex flex-col gap-4">
+<!-- Row 1: Video Call -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl hover:bg-surface-container transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Sarah Jenkins" class="w-14 h-14 rounded-full object-cover" data-alt="portrait of an elegant young woman with long dark hair smiling softly with cinematic warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcv3KH-lKy1oWaX4_2mmS7P_y7u4v7PEWkultSI9xS4033jJzwgcEvgMTFhTnbMdtFk_5miGxLQYHKVHXwDzHcbS_S2W7ooJieka6ET6sNMajZrngZ5e2x0g4KMgpLokOtIhAWCzp-CZ1ci04I2Oaez_YlDCiwb95M_ebtbQ2038-vAaupySQUV4MLjzRmGJrkajV_FuQNXAFvgWE_Yx1wS4ZDvhm5zRgUvOcm9lUFnngrg67RIIiRiNS0oSC5cglSpLN4VfRiAzk"/>
+<div class="flex flex-col justify-center">
+<h3 class="font-headline text-lg font-semibold text-on-surface tracking-tight mb-0.5">Sarah Jenkins</h3>
+<div class="flex items-center gap-1.5 text-sm text-on-surface-variant font-body">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>15 min · Today</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2">
+<span class="text-tertiary-container font-headline font-bold text-sm tracking-wide">- 150 🪙</span>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-primary flex items-center justify-center hover:bg-surface-bright transition-all group-hover:scale-105">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+<!-- Row 2: Voice Call -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl hover:bg-surface-container transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Marcus Thorne" class="w-14 h-14 rounded-full object-cover" data-alt="close up portrait of a middle aged man with a well groomed beard looking directly at the camera with a neutral expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1BUIj1hfx69l7NFNJSdj6VqGxw2rTq0-QdWhlJQzbZZ6UhR_phZKl0OUx8RRQQVXl1mm1ymj1YhltWFkQRR8o01Kh-OTy5gM54J8Xv3YiOzAyOBlfuh1a2XbyrjSm_5tPHI40JQnpXDD8rFPP_Gy-VmLku_KszYyDLsRb9aMli0rO1TVohebpTp5r8IX6zVIUX2mol0tA5rg6PtPELbg-JUswLmmIDvT8i_qjy1TZBi6hS_gJr6zR9Ds5H8qPJ-9a0dbr3XlNwPM"/>
+<div class="flex flex-col justify-center">
+<h3 class="font-headline text-lg font-semibold text-on-surface tracking-tight mb-0.5">Marcus Thorne</h3>
+<div class="flex items-center gap-1.5 text-sm text-on-surface-variant font-body">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>45 min · Yesterday</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2">
+<span class="text-tertiary-container font-headline font-bold text-sm tracking-wide">- 450 🪙</span>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-primary flex items-center justify-center hover:bg-surface-bright transition-all group-hover:scale-105">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+<!-- Row 3: Video Call -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl hover:bg-surface-container transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<img alt="Elena Rostova" class="w-14 h-14 rounded-full object-cover" data-alt="fashion portrait of a woman with striking features and flawless makeup looking away thoughtfully in soft mood lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAqvLr-7ZqdXJJQ4sTy5MV95rty-f5EqI-Z-B11Q6uMVoJRK56sxBI63-49Sqm6RyUV5CrUUSbAiZx7OCEt_0c0W5F17lvo6CoLZ3Gk6iwDmRKzEVbUUfu0QsFDCQklMR_4kqtXsWCiBhLtvr2aPFs4W0j6-og0pj8hln1ePKel7ylnGjZWLDuVky15hHF0OjhvrFNZ2TDQYnvLQIW_CTUJsIjAGoJiGoRsKe6sIymmGbAANV12qWBsqMEGp8U9VWj9cpf2dBCFLc"/>
+<div class="flex flex-col justify-center">
+<h3 class="font-headline text-lg font-semibold text-on-surface tracking-tight mb-0.5">Elena Rostova</h3>
+<div class="flex items-center gap-1.5 text-sm text-on-surface-variant font-body">
+<span class="material-symbols-outlined text-[16px]">videocam</span>
+<span>8 min · Tue</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2">
+<span class="text-tertiary-container font-headline font-bold text-sm tracking-wide">- 80 🪙</span>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-primary flex items-center justify-center hover:bg-surface-bright transition-all group-hover:scale-105">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+<!-- Row 4: Voice Call -->
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl hover:bg-surface-container transition-colors group cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">person</span>
+</div>
+<div class="flex flex-col justify-center">
+<h3 class="font-headline text-lg font-semibold text-on-surface tracking-tight mb-0.5">Unknown Caller</h3>
+<div class="flex items-center gap-1.5 text-sm text-on-surface-variant font-body">
+<span class="material-symbols-outlined text-[16px]">call_missed</span>
+<span>Missed · Mon</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 pl-2">
+<span class="text-on-surface-variant font-headline font-bold text-sm tracking-wide">0 🪙</span>
+<button class="w-12 h-12 rounded-full bg-surface-container-highest text-primary flex items-center justify-center hover:bg-surface-bright transition-all group-hover:scale-105">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md rounded-[3rem] z-50 flex justify-around items-center px-4 bg-slate-900/60 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)] h-20">
+<!-- Home (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors rounded-full cursor-pointer w-16">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</div>
+<!-- Browse (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors rounded-full cursor-pointer w-16">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Browse</span>
+</div>
+<!-- Calls (Active) -->
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500/20 to-violet-900/20 text-violet-300 rounded-full p-3 scale-95 transition-transform duration-200 w-16">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Calls</span>
+</div>
+<!-- Wallet (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors rounded-full cursor-pointer w-16">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Wallet</span>
+</div>
+<!-- Profile (Inactive) -->
+<div class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors rounded-full cursor-pointer w-16">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

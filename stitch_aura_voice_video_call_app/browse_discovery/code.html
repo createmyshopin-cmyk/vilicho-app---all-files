@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Browse / Discovery Tab</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#080e1a",
+                    "tertiary-fixed-dim": "#ff7b74",
+                    "surface-dim": "#080e1a",
+                    "tertiary-dim": "#ff716a",
+                    "on-secondary-container": "#e3c4ff",
+                    "primary-fixed": "#ae8dff",
+                    "inverse-primary": "#6e3bd7",
+                    "surface-container-lowest": "#000000",
+                    "secondary-container": "#5e2c91",
+                    "on-secondary-fixed-variant": "#69379c",
+                    "on-secondary-fixed": "#4b147d",
+                    "on-tertiary": "#490005",
+                    "surface-container-highest": "#1e2637",
+                    "on-error": "#490013",
+                    "on-primary-fixed-variant": "#370086",
+                    "error-container": "#a70138",
+                    "inverse-on-surface": "#4f5563",
+                    "surface-container-high": "#18202f",
+                    "surface-container": "#131a28",
+                    "surface-tint": "#ba9eff",
+                    "on-tertiary-fixed": "#3a0003",
+                    "primary-fixed-dim": "#a27cff",
+                    "on-primary-fixed": "#000000",
+                    "on-primary": "#39008c",
+                    "surface-container-low": "#0d1320",
+                    "error": "#ff6e84",
+                    "on-surface-variant": "#a6abbb",
+                    "on-background": "#e0e5f6",
+                    "outline": "#707584",
+                    "tertiary-fixed": "#ff928b",
+                    "background": "#080e1a",
+                    "primary-container": "#ae8dff",
+                    "secondary-dim": "#bb87f1",
+                    "surface-variant": "#1e2637",
+                    "primary": "#ba9eff",
+                    "on-tertiary-fixed-variant": "#79000e",
+                    "error-dim": "#d73357",
+                    "tertiary-container": "#fd4e4d",
+                    "tertiary": "#ff716a",
+                    "secondary": "#c08cf7",
+                    "on-surface": "#e0e5f6",
+                    "on-error-container": "#ffb2b9",
+                    "secondary-fixed-dim": "#dab4ff",
+                    "on-secondary": "#390068",
+                    "secondary-fixed": "#e4c6ff",
+                    "primary-dim": "#8455ef",
+                    "on-tertiary-container": "#1f0001",
+                    "on-primary-container": "#2b006e",
+                    "inverse-surface": "#f9f9ff",
+                    "outline-variant": "#424855",
+                    "surface-bright": "#232c3e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": [
+                            "Manrope", "sans-serif"
+                    ],
+                    "body": [
+                            "Inter", "sans-serif"
+                    ],
+                    "label": [
+                            "Inter", "sans-serif"
+                    ]
+            }
+        },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen pb-32">
+<!-- Top Navigation / Search Area -->
+<header class="sticky top-0 z-40 bg-surface/80 backdrop-blur-xl pb-4 pt-6 px-4">
+<div class="flex items-center gap-4 mb-6">
+<h1 class="font-headline text-3xl font-bold text-on-surface flex-1">Discover</h1>
+<div class="w-12 h-12 rounded-full bg-surface-container overflow-hidden flex-shrink-0 border border-outline-variant/15">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young woman with natural makeup, warm studio lighting, dark background, professional photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaPD1hWsAMg2LSkhfqA0a3kUTHUexh-KM1ay-Xho-RzZHWwj-Kh2Ji5CbKEPX-MxVGGnyygbXFq5dszEQQDFPEYl-pUNM4kSssn44XTTJELbLPKgUIQkpd5hy9RZ_5B6dwsuV7B41OK0o1gJ1GkgJkYohRVS-QcQC8JGdguz3dEbsoQBNMCuSPyPQU0fJtusdOHwYJroBJJTqHcovpOfXuo1bj8TDymBdWQ2U7wD35Ctz3eyT1l3wr8J26tqN8CHTXcIvSpJH1WTE"/>
+</div>
+</div>
+<!-- Sticky Search Bar -->
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" style="font-variation-settings: 'FILL' 0;">search</span>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder:text-outline-variant font-body text-base rounded-full py-4 pl-12 pr-4 border border-outline-variant/15 focus:outline-none focus:border-primary/50 focus:bg-surface-container-high transition-colors" placeholder="Search by name..." type="text"/>
+</div>
+<!-- Categories (Horizontal Scroll) -->
+<div class="flex overflow-x-auto gap-3 mt-6 pb-2 scrollbar-hide" style="-ms-overflow-style: none; scrollbar-width: none;">
+<button class="bg-gradient-to-r from-primary to-primary-dim text-on-primary font-label text-sm font-semibold py-2.5 px-6 rounded-full flex-shrink-0 shadow-[0_4px_12px_rgba(186,158,255,0.2)]">
+                All
+            </button>
+<button class="bg-surface-variant text-on-surface-variant font-label text-sm font-medium py-2.5 px-6 rounded-full flex-shrink-0 hover:bg-surface-bright transition-colors">
+                Voice Chat
+            </button>
+<button class="bg-surface-variant text-on-surface-variant font-label text-sm font-medium py-2.5 px-6 rounded-full flex-shrink-0 hover:bg-surface-bright transition-colors">
+                Video Chat
+            </button>
+<button class="bg-surface-variant text-on-surface-variant font-label text-sm font-medium py-2.5 px-6 rounded-full flex-shrink-0 hover:bg-surface-bright transition-colors">
+                Gaming
+            </button>
+<button class="bg-surface-variant text-on-surface-variant font-label text-sm font-medium py-2.5 px-6 rounded-full flex-shrink-0 hover:bg-surface-bright transition-colors">
+                Education
+            </button>
+</div>
+</header>
+<!-- Main Content Grid -->
+<main class="px-4 mt-2">
+<div class="grid grid-cols-2 gap-4">
+<!-- Host Card 1 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="Elena R." class="w-full h-full object-cover" data-alt="Portrait of a young woman smiling in a dimly lit studio setting with soft purple accent lighting, looking directly at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6oa7IWqQROMYIH_oTf8gHWoEHGtH7sM-WIfeKbJF_mHezzyBtB1haDpB8tReDaYBELw5ecRtf8634o316QIK_gflr2j16foSQKr9UKwKFEP2VaJwd7WbZW2uONntWMr7LkYQIeYPLaewVrcpl48xvFX4dmRWnLYWx35WCCyKlCxKcSteaMU0qQnB8vBBOubWXRmNs_xiEPgi1laLHzCnD02ok4-TrmLy_J3C5ZpAClr8wHK-hpCKdXhRnITq5JBk0hko2-5tFJW8"/>
+<!-- Gradient Overlay -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<!-- Online Status -->
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-[#10b981] shadow-[0_0_8px_#10b981]"></div>
+<span class="font-label text-xs text-on-surface font-medium">Online</span>
+</div>
+<!-- Price -->
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">2.5k / min</span>
+</div>
+<!-- Info -->
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Elena R.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">mic</span>
+                            Voice Chat
+                        </p>
+</div>
+</div>
+</div>
+<!-- Host Card 2 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="Marcus T." class="w-full h-full object-cover" data-alt="Portrait of a young man with a serious expression, dark moody lighting with a hint of blue neon, professional studio shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1Kb0P21UUi2G0EU6zD62fubxNrbuL8A1VNpGp9ytAkiOMOAS9dQMcPF7P8t-xgcoPnCvLFqNq5jGhRcpqWtRRU804hZiHTr5027r43EOguhVKbN73njOJF5uW2LwMjZKGjuoAnD4fhJdLN6kQyUc5cfzM9_bJYI-6vQs_fY1KRBRhgSJoi3ZoBxzv2vi5ruwuSuXMVYWMeTTTxUHYbKMYJcH5TaiwFR8ZCg07xEe5tg4OkV1MT4NzozHjUL_pELGF6V8EsIDV1A0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<!-- Busy Status -->
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-error shadow-[0_0_8px_var(--tw-colors-error)]"></div>
+<span class="font-label text-xs text-on-surface font-medium">In Call</span>
+</div>
+<!-- Price -->
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">3.0k / min</span>
+</div>
+<!-- Info -->
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Marcus T.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">videocam</span>
+                            Video Chat
+                        </p>
+</div>
+</div>
+</div>
+<!-- Host Card 3 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="Sarah J." class="w-full h-full object-cover" data-alt="Portrait of a young woman wearing gaming headset, colorful RGB lighting in the background, focused expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSakpcd55ZiDQ91nl6gExszCAZjXu9P5K574Bm-NgH4lX7XEZw9rAsB5jfL_gFwNtbGXyE66qkcBTzdhho_5S5FRs2BJmfGEmh5E2KIiqrRAfWXih9gyCpKOvebRPwXitrRw21Dze4RecfKIkp_n3RrGxAABhAHDZrqviqLS_Uc6dufAcgN7FnFzKltzUPepR6AbxLEL7WwG0Isbf-Is5w2hCMzKiRNnf3wTz5W1Y0GDjR3CbtymXqBS8WzdkV_N5Tg_dCXllkCR4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-[#10b981] shadow-[0_0_8px_#10b981]"></div>
+<span class="font-label text-xs text-on-surface font-medium">Online</span>
+</div>
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">1.5k / min</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Sarah J.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">sports_esports</span>
+                            Gaming
+                        </p>
+</div>
+</div>
+</div>
+<!-- Host Card 4 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="David L." class="w-full h-full object-cover" data-alt="Portrait of a man in his 30s wearing glasses, sitting in a dimly lit library setting, intelligent and calm demeanor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi6PUACWaDiIpYlAtHH3bSxXYxlDJaHSgxUBbiQhRJW2s56iFVGS2vSEBHB5A-lK0SFd02gaxJhQdsGKVXDe0zCz8RjjCl4_uU_nL4oOYWrCt91IprM3beZQpx4Mmns3ojD-_XICOq-xLdgKaBicgIXTq9LSTRZaAajhsnVKWCeylIJF1EeLblDP5VPWLruOtbdac-Zvrph-GqE4N5CFPMTKHW0OjvOGHq8DB4x_1Fi7ZAG3A8UnoJAXoig5Y8VfrZb5sdrbfKPf4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-outline shadow-[0_0_8px_var(--tw-colors-outline)]"></div>
+<span class="font-label text-xs text-on-surface-variant font-medium">Offline</span>
+</div>
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">4.0k / min</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">David L.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">school</span>
+                            Education
+                        </p>
+</div>
+</div>
+</div>
+<!-- Host Card 5 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="Aisha K." class="w-full h-full object-cover" data-alt="Portrait of a beautiful young woman with dark curly hair, moody cinematic lighting, looking away from camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBX9cx8Tn_fZd4G6RawTZQaQSKS-LSixdFrFD6U4O4uPFCDsI_1mtAwwG21lsU1Ej-3vs5JxlLQeNfG84Ajtof5tXJcE2MRQKQp5LyEhMUIsDhZeiQZc5fOUYT5r9pyvd1M_OCkLtg9P-Jzi2-hX6ihs0prFra8jl5BiAqqVQhmflfhHmTp63ynXvthLvSeIjbh1o581_WJVX0eEN74sf8GEJnpw9eTLbhRazG07s128BQ_wkLw9qWVu-mOTYSYcRPhWK4nuJeNQsw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-[#10b981] shadow-[0_0_8px_#10b981]"></div>
+<span class="font-label text-xs text-on-surface font-medium">Online</span>
+</div>
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">2.0k / min</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Aisha K.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">mic</span>
+                            Voice Chat
+                        </p>
+</div>
+</div>
+</div>
+<!-- Host Card 6 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden relative group">
+<div class="aspect-square relative w-full h-full">
+<img alt="Tom H." class="w-full h-full object-cover" data-alt="Portrait of a young man smiling warmly, relaxed casual setting, soft natural light mixed with ambient room lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjFwWGFy4MeRTDgG4bW63gv5oONdpr2s6iN76Wp9bmCvNEyQ1YeBgp-mezNYQbvQnDjqnOQYxohCJW03WM_EkNQDP1pys6bvbDVdKdpSxUasRHGRoGogtJyUKu4wRA8Sd7VcyJN1l137_JbDIUypt8YLgnH9ZeFC_9Jx3Pkvey3z4lr4IQgG-Gy57jFwYQexklvsPwNCnIL7S4GuT2ESejVQIAxkV_xiadRQx9Z4wynj8qeFj0R2I31Pfk0JiDJZr3NZMqS3Arx0U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-surface-container-lowest/20 to-transparent"></div>
+<div class="absolute top-3 left-3 flex items-center gap-1.5 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<div class="w-2 h-2 rounded-full bg-[#10b981] shadow-[0_0_8px_#10b981]"></div>
+<span class="font-label text-xs text-on-surface font-medium">Online</span>
+</div>
+<div class="absolute top-3 right-3 bg-surface-container-highest/80 backdrop-blur-md px-2.5 py-1 rounded-full">
+<span class="font-label text-xs text-primary font-semibold">1.8k / min</span>
+</div>
+<div class="absolute bottom-3 left-3 right-3">
+<h3 class="font-headline text-lg font-bold text-on-surface mb-1">Tom H.</h3>
+<p class="font-body text-xs text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">videocam</span>
+                            Video Chat
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Filter FAB -->
+<button class="fixed bottom-32 right-6 w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.5)] border border-outline-variant/20 z-40 active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 0;">tune</span>
+</button>
+<!-- Bottom Navigation Bar (Generated from JSON) -->
+<nav class="bg-slate-900/60 backdrop-blur-xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md rounded-[3rem] shadow-[0_20px_40px_rgba(0,0,0,0.4)] md:hidden z-50">
+<div class="flex justify-around items-center px-4 py-2">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</button>
+<!-- Browse (Active) -->
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500/20 to-violet-900/20 text-violet-300 rounded-full p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Browse</span>
+</button>
+<!-- Calls (Inactive) -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">call</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Calls</span>
+</button>
+<!-- Wallet (Inactive) -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">account_balance_wallet</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Wallet</span>
+</button>
+<!-- Profile (Inactive) -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</button>
+</div>
+</nav>
+</body></html>

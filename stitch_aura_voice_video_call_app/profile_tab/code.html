@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile - The Velvet Stage</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#080e1a",
+                    "tertiary-fixed-dim": "#ff7b74",
+                    "surface-dim": "#080e1a",
+                    "tertiary-dim": "#ff716a",
+                    "on-secondary-container": "#e3c4ff",
+                    "primary-fixed": "#ae8dff",
+                    "inverse-primary": "#6e3bd7",
+                    "surface-container-lowest": "#000000",
+                    "secondary-container": "#5e2c91",
+                    "on-secondary-fixed-variant": "#69379c",
+                    "on-secondary-fixed": "#4b147d",
+                    "on-tertiary": "#490005",
+                    "surface-container-highest": "#1e2637",
+                    "on-error": "#490013",
+                    "on-primary-fixed-variant": "#370086",
+                    "error-container": "#a70138",
+                    "inverse-on-surface": "#4f5563",
+                    "surface-container-high": "#18202f",
+                    "surface-container": "#131a28",
+                    "surface-tint": "#ba9eff",
+                    "on-tertiary-fixed": "#3a0003",
+                    "primary-fixed-dim": "#a27cff",
+                    "on-primary-fixed": "#000000",
+                    "on-primary": "#39008c",
+                    "surface-container-low": "#0d1320",
+                    "error": "#ff6e84",
+                    "on-surface-variant": "#a6abbb",
+                    "on-background": "#e0e5f6",
+                    "outline": "#707584",
+                    "tertiary-fixed": "#ff928b",
+                    "background": "#080e1a",
+                    "primary-container": "#ae8dff",
+                    "secondary-dim": "#bb87f1",
+                    "surface-variant": "#1e2637",
+                    "primary": "#ba9eff",
+                    "on-tertiary-fixed-variant": "#79000e",
+                    "error-dim": "#d73357",
+                    "tertiary-container": "#fd4e4d",
+                    "tertiary": "#ff716a",
+                    "secondary": "#c08cf7",
+                    "on-surface": "#e0e5f6",
+                    "on-error-container": "#ffb2b9",
+                    "secondary-fixed-dim": "#dab4ff",
+                    "on-secondary": "#390068",
+                    "secondary-fixed": "#e4c6ff",
+                    "primary-dim": "#8455ef",
+                    "on-tertiary-container": "#1f0001",
+                    "on-primary-container": "#2b006e",
+                    "inverse-surface": "#f9f9ff",
+                    "outline-variant": "#424855",
+                    "surface-bright": "#232c3e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen pb-32">
+<!-- Profile Header Section -->
+<header class="flex flex-col items-center pt-16 pb-8 px-6">
+<div class="relative mb-6">
+<div class="w-32 h-32 rounded-full overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.4)] relative bg-surface-container">
+<img alt="Profile Picture" class="w-full h-full object-cover" data-alt="Professional close-up studio portrait of a young woman with soft dramatic lighting against a dark charcoal background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGWyTi1MeefUF7Bpzno4MvdCHgrp8KgTwi8U8OkV-XcJdRbTgZiJsHdZWjujpW9TYaP-bgZXjOYhs2CPYSILQPxmhQA3S4vnZ9KNEZYR0bngIrEw9L6IAyYkyzoYJA5-nwu3EYCHZoaQcjaYZYmykSZ8kRMbA1NOrRPdMuuP5NWpz4RffO6R5DYZotzKx05vc7tApKkTnqzL2FMYgsDJcIfdDc98g68RXqOhutFttOdDv3oWjvdojkp3i3pusfV5Wzh5spZzQ-Jpc"/>
+</div>
+<button class="absolute bottom-0 right-0 w-11 h-11 rounded-full bg-surface-container-highest flex items-center justify-center text-primary shadow-[0_10px_20px_rgba(0,0,0,0.3)] hover:bg-surface-bright transition-colors group">
+<span class="material-symbols-outlined text-[20px] group-hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">edit</span>
+</button>
+</div>
+<h1 class="font-headline text-3xl font-extrabold text-on-surface mb-1 tracking-tight">Alex Morgan</h1>
+<p class="text-on-surface-variant font-medium text-lg">+1 (555) 019-2834</p>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-6 flex flex-col gap-6 max-w-2xl mx-auto w-full">
+<!-- Stats Row (Bento Style) -->
+<div class="grid grid-cols-2 gap-4">
+<!-- Total Calls -->
+<div class="bg-surface-container-low rounded-xl p-6 flex flex-col items-center justify-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<span class="font-headline text-3xl font-bold text-on-surface mb-1">42</span>
+<span class="text-on-surface-variant text-sm font-medium tracking-wide">Total Calls</span>
+</div>
+<!-- Total Minutes -->
+<div class="bg-surface-container-low rounded-xl p-6 flex flex-col items-center justify-center relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-4 text-secondary">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">schedule</span>
+</div>
+<span class="font-headline text-3xl font-bold text-on-surface mb-1">158</span>
+<span class="text-on-surface-variant text-sm font-medium tracking-wide">Total Minutes</span>
+</div>
+</div>
+<!-- Settings List -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden flex flex-col">
+<!-- Notifications -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-bright/40 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">notifications</span>
+</div>
+<span class="text-on-surface font-medium text-[17px]">Notifications</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface-variant transition-colors">chevron_right</span>
+</button>
+<!-- Privacy -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-bright/40 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">lock</span>
+</div>
+<span class="text-on-surface font-medium text-[17px]">Privacy</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface-variant transition-colors">chevron_right</span>
+</button>
+<!-- Help & Support -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-surface-bright/40 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant group-hover:text-primary group-hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-[20px]">help</span>
+</div>
+<span class="text-on-surface font-medium text-[17px]">Help &amp; Support</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:text-on-surface-variant transition-colors">chevron_right</span>
+</button>
+<div class="h-4 bg-surface-container-low w-full"></div> <!-- Spacing before logout, keeping container contiguous -->
+<!-- Log Out -->
+<button class="w-full flex items-center justify-between p-5 hover:bg-tertiary-container/10 transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-tertiary-container group-hover:bg-tertiary-container/20 transition-colors">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+</div>
+<span class="text-tertiary-container font-semibold text-[17px]">Log Out</span>
+</div>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Shell (Mobile only) -->
+<nav class="md:hidden bg-slate-900/60 backdrop-blur-xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[92%] max-w-md rounded-[3rem] shadow-[0_20px_40px_rgba(0,0,0,0.4)] flex justify-around items-center px-4 py-2 z-50">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-violet-300 transition-colors">home</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase group-hover:text-violet-300 transition-colors">Home</span>
+</button>
+<!-- Browse -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-violet-300 transition-colors">explore</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase group-hover:text-violet-300 transition-colors">Browse</span>
+</button>
+<!-- Calls -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-violet-300 transition-colors">call</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase group-hover:text-violet-300 transition-colors">Calls</span>
+</button>
+<!-- Wallet -->
+<button class="flex flex-col items-center justify-center text-slate-400 p-3 hover:bg-slate-800/40 transition-colors scale-95 active:scale-90 transition-transform duration-200 rounded-full w-16 group">
+<span class="material-symbols-outlined mb-1 group-hover:text-violet-300 transition-colors">account_balance_wallet</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase group-hover:text-violet-300 transition-colors">Wallet</span>
+</button>
+<!-- Profile (Active) -->
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-violet-500/20 to-violet-900/20 text-violet-300 rounded-full p-3 scale-95 active:scale-90 transition-transform duration-200 w-16">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-['Manrope'] text-[10px] font-semibold tracking-wide uppercase">Profile</span>
+</button>
+</nav>
+</body></html>

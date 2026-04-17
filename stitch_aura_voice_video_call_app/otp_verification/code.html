@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OTP Verification</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#080e1a",
+                        "tertiary-fixed-dim": "#ff7b74",
+                        "surface-dim": "#080e1a",
+                        "tertiary-dim": "#ff716a",
+                        "on-secondary-container": "#e3c4ff",
+                        "primary-fixed": "#ae8dff",
+                        "inverse-primary": "#6e3bd7",
+                        "surface-container-lowest": "#000000",
+                        "secondary-container": "#5e2c91",
+                        "on-secondary-fixed-variant": "#69379c",
+                        "on-secondary-fixed": "#4b147d",
+                        "on-tertiary": "#490005",
+                        "surface-container-highest": "#1e2637",
+                        "on-error": "#490013",
+                        "on-primary-fixed-variant": "#370086",
+                        "error-container": "#a70138",
+                        "inverse-on-surface": "#4f5563",
+                        "surface-container-high": "#18202f",
+                        "surface-container": "#131a28",
+                        "surface-tint": "#ba9eff",
+                        "on-tertiary-fixed": "#3a0003",
+                        "primary-fixed-dim": "#a27cff",
+                        "on-primary-fixed": "#000000",
+                        "on-primary": "#39008c",
+                        "surface-container-low": "#0d1320",
+                        "error": "#ff6e84",
+                        "on-surface-variant": "#a6abbb",
+                        "on-background": "#e0e5f6",
+                        "outline": "#707584",
+                        "tertiary-fixed": "#ff928b",
+                        "background": "#080e1a",
+                        "primary-container": "#ae8dff",
+                        "secondary-dim": "#bb87f1",
+                        "surface-variant": "#1e2637",
+                        "primary": "#ba9eff",
+                        "on-tertiary-fixed-variant": "#79000e",
+                        "error-dim": "#d73357",
+                        "tertiary-container": "#fd4e4d",
+                        "tertiary": "#ff716a",
+                        "secondary": "#c08cf7",
+                        "on-surface": "#e0e5f6",
+                        "on-error-container": "#ffb2b9",
+                        "secondary-fixed-dim": "#dab4ff",
+                        "on-secondary": "#390068",
+                        "secondary-fixed": "#e4c6ff",
+                        "primary-dim": "#8455ef",
+                        "on-tertiary-container": "#1f0001",
+                        "on-primary-container": "#2b006e",
+                        "inverse-surface": "#f9f9ff",
+                        "outline-variant": "#424855",
+                        "surface-bright": "#232c3e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom hide number input arrows */
+        input[type="number"]::-webkit-inner-spin-button,
+        input[type="number"]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+        input[type="number"] {
+            -moz-appearance: textfield;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col selection:bg-primary-dim selection:text-white antialiased">
+<!-- Top App Bar (Modified for focused flow) -->
+<header class="flex justify-between items-center w-full px-6 py-4 bg-transparent fixed top-0 left-0 right-0 z-50">
+<button aria-label="Go back" class="flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-low hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-on-surface" data-icon="arrow_back">arrow_back</span>
+</button>
+<!-- No active nav or brand logo here to keep focus on the task -->
+<div class="w-12 h-12"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 pt-24 pb-12 w-full max-w-md mx-auto relative z-10">
+<!-- Header Section -->
+<div class="w-full mb-12 text-center md:text-left flex flex-col gap-4">
+<div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-surface-container-low mb-2 self-center md:self-start shadow-[0_20px_40px_rgba(0,0,0,0.2)]">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="dialpad">dialpad</span>
+</div>
+<h1 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface">
+                Verify your number
+            </h1>
+<p class="font-body text-on-surface-variant text-base md:text-lg max-w-[280px] mx-auto md:mx-0">
+                Enter the 6-digit code sent to <br/>
+<span class="text-on-surface font-medium mt-1 inline-block">+91 98765 43210</span>
+</p>
+</div>
+<!-- OTP Input Section (Bento-style layout for inputs) -->
+<div class="w-full flex justify-between gap-2 md:gap-3 mb-10">
+<!-- Box 1 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input autofocus="" class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="5" type="number" value="5"/>
+</div>
+<!-- Box 2 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="0" type="number" value="0"/>
+</div>
+<!-- Box 3 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="" type="number" value=""/>
+</div>
+<!-- Box 4 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="" type="number" value=""/>
+</div>
+<!-- Box 5 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="" type="number" value=""/>
+</div>
+<!-- Box 6 -->
+<div class="relative w-full aspect-square max-w-[3.5rem] md:max-w-[4rem]">
+<input class="w-full h-full text-center bg-surface-container-lowest text-on-surface font-headline text-2xl font-bold rounded-xl md:rounded-2xl border-none outline-none focus:bg-surface-container-high focus:ring-1 focus:ring-primary/50 transition-all shadow-[0_10px_20px_rgba(0,0,0,0.2)] caret-primary" maxlength="1" pattern="\d*" placeholder="" type="number" value=""/>
+</div>
+</div>
+<!-- Footer / Action Section -->
+<div class="w-full mt-auto mb-8 flex flex-col items-center gap-6">
+<!-- Resend Action (Disabled State) -->
+<button class="flex items-center gap-2 px-6 py-3 rounded-full bg-surface-container-low text-on-surface-variant font-body font-medium text-sm transition-all opacity-70 cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-[18px]" data-icon="timer">timer</span>
+<span>Resend in 00:45</span>
+</button>
+<!-- Main CTA (Disabled until 6 digits entered, shown active for visual completeness but structurally muted if we were using logic) -->
+<!-- Using a subtle glassmorphism effect instead of pure disabled flat color to maintain premium feel -->
+<button class="w-full h-[56px] rounded-full bg-surface-container-highest text-primary/50 font-headline font-bold text-lg flex items-center justify-center transition-all cursor-not-allowed border border-outline-variant/15">
+                Verify
+            </button>
+<!-- Example of what it would look like active (hidden)
+            <button class="w-full h-[56px] rounded-full bg-gradient-to-r from-primary to-primary-dim text-surface-container-lowest font-headline font-bold text-lg flex items-center justify-center shadow-[0_20px_40px_rgba(186,158,255,0.2)] transition-all hover:brightness-110 active:scale-[0.98]">
+                Verify
+            </button>
+            -->
+</div>
+</main>
+<!-- Ambient background glows -->
+<div class="fixed top-[-10%] left-[-10%] w-[50vw] h-[50vw] rounded-full bg-primary/5 blur-[120px] pointer-events-none z-0"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[40vw] h-[40vw] rounded-full bg-secondary-container/5 blur-[100px] pointer-events-none z-0"></div>
+</body></html>

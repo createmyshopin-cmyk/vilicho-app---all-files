@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "528966265210",
+    "project_id": "vilicho-mobile-app",
+    "storage_bucket": "vilicho-mobile-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:528966265210:android:f74c3876bef8997363cec3",
+        "android_client_info": {
+          "package_name": "com.createmyshop.in.browse_discovery_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "528966265210-0429hue8m9ra13lc48bo07fvpg01k2jp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.createmyshop.in.browse_discovery_app",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "528966265210-1lbt3qsopl915sb87vcm9e5thk7a7ccr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAz_uM8ACFbMox988TqAqLAoNpdw0WSxbE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "528966265210-1lbt3qsopl915sb87vcm9e5thk7a7ccr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
